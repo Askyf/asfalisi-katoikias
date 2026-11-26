@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="Ασφάλιση κατοικίας, επαγγελματικών χώρων και Airbnb στα Χανιά. Προσωπική εξυπηρέτηση, ευέλικτες καλύψεις, άμεση προσφορά." />
-  <title>Ασφάλιση Κατοικίας Χανια | Προστασία για το σπίτι σας</title>
+  <title>Ασφάλιση Κατοικίας Χανιά | Προστασία για το σπίτι σας</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,600;14..32,700;14..32,800;14..32,900&display=swap" rel="stylesheet" />
@@ -878,6 +878,21 @@
       .nav-test-btn { display: inline-flex !important; align-items: center; gap: 6px; }
     }
     @media (max-width: 550px) { .tenant-checklist { grid-template-columns: 1fr; } }
+    /* Σύνδεσμος προς τα σενάρια ζημιάς */
+    .tenant-scenarios {
+      display: flex; align-items: center; gap: 18px; margin-top: 28px; padding: 20px 24px;
+      background: rgba(212,237,110,0.08); border: 1px solid rgba(212,237,110,0.35); border-radius: 20px; transition: 0.2s;
+    }
+    .tenant-scenarios:hover { background: rgba(212,237,110,0.14); border-color: var(--lime); transform: translateY(-2px); }
+    .ts-icon { width: 48px; height: 48px; border-radius: 14px; background: var(--lime); color: var(--ink); display: grid; place-items: center; font-size: 1.2rem; flex-shrink: 0; }
+    .ts-text { flex: 1; display: flex; flex-direction: column; gap: 2px; }
+    .ts-text strong { font-size: 1.1rem; color: #fff; }
+    .ts-text small { font-size: 0.9rem; color: #d6e2dd; font-weight: 500; }
+    .ts-go { display: inline-flex; align-items: center; gap: 8px; background: var(--lime); color: var(--ink); padding: 12px 22px; border-radius: 60px; font-weight: 800; font-size: 0.92rem; white-space: nowrap; }
+    @media (max-width: 700px) {
+      .tenant-scenarios { flex-direction: column; align-items: flex-start; }
+      .ts-go { width: 100%; justify-content: center; }
+    }
 
     /* ===== Αίτηση προσφοράς (από landing-asfalisi-katoikias-xania) ===== */
     #quote {
@@ -1283,6 +1298,11 @@
         <div><i class="fas fa-check"></i> Θραύση κρυστάλλων</div>
         <div><i class="fas fa-check"></i> Ηλεκτρονικά & φορητές συσκευές</div>
       </div>
+      <a class="tenant-scenarios" href="senaria-zimias.html">
+        <span class="ts-icon"><i class="fas fa-calculator"></i></span>
+        <span class="ts-text"><strong>5 πραγματικά σενάρια ζημιάς</strong><small>Διάρρηξη, πλημμύρα, φωτιά, τραυματισμός επισκέπτη, θραύση τζαμιού: δείτε τι κοστίζει χωρίς ασφάλεια.</small></span>
+        <span class="ts-go">Δείτε τα σενάρια <i class="fas fa-arrow-right"></i></span>
+      </a>
     </div>
   </section>
 
@@ -1476,6 +1496,7 @@
           <p><a href="#coverage">Καλύψεις</a></p>
           <p><a href="#airbnb">Airbnb</a></p>
           <p><a href="#tenant">Ασφάλεια ενοικιαστή</a></p>
+          <p><a href="senaria-zimias.html">Σενάρια ζημιάς ενοικιαστή</a></p>
           <p><a href="#steps">Βήματα</a></p>
           <p><a href="#faq">FAQ</a></p>
           <p><a href="#test">Τεστ ανασφάλιστης περιουσίας</a></p>

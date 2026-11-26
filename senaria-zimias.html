@@ -1,491 +1,488 @@
 <!DOCTYPE html>
 <html lang="el">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>5 Πραγματικά Σενάρια Ζημιάς Ενοικιαστή | Ασφάλειες Αθητάκης</title>
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-:root{
-  --paper:#F6F4EC;
-  --paper-dim:#EDE9DC;
-  --blue:#1F4E76;
-  --blue-deep:#153A5A;
-  --blue-soft:#2F6796;
-  --ink:#1E2933;
-  --ink-soft:#2A333B;
-  --red:#C23B22;
-  --red-soft:#E05A3A;
-  --line:#B9C6D1;
-  --line-soft:#DBD5C4;
-  --white:#FFFFFF;
-  --shadow-sm:0 2px 6px rgba(0,0,0,.04);
-  --shadow-md:0 6px 24px rgba(21,58,90,.08);
-  --shadow-lg:0 16px 48px rgba(21,58,90,.12);
-  --radius:6px;
-  --radius-lg:10px;
-}
-*{margin:0;padding:0;box-sizing:border-box;}
-html{scroll-behavior:smooth;}
-body{font-family:'IBM Plex Sans',sans-serif;background:var(--paper);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;}
-h1,h2,h3{font-family:'IBM Plex Sans',sans-serif;font-weight:700;letter-spacing:-.01em;color:var(--blue-deep);}
-.mono{font-family:'IBM Plex Mono',monospace;}
-a{color:inherit;}
-img{max-width:100%;display:block;}
-.container{width:92%;max-width:1160px;margin:0 auto;}
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="5 πραγματικά σενάρια ζημιάς για ενοικιαστές στα Χανιά: διάρρηξη, πλημμύρα, φωτιά, τραυματισμός επισκέπτη, θραύση τζαμιού. Τι κοστίζει χωρίς ασφάλεια και τι καλύπτει η ασφάλεια ενοικιαστή." />
+  <title>5 Πραγματικά Σενάρια Ζημιάς Ενοικιαστή | Ασφάλιση Κατοικίας Χανιά</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,600;14..32,700;14..32,800;14..32,900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    :root {
+      --ink: #11231e; --muted: #2c3b36; --paper: #f6f7f4; --white: #ffffff;
+      --green: #0d6b5b; --green-2: #095147; --lime: #d4ed6e; --line: #dae1db;
+      --red: #C23B22; --red-dark: #9E2F1B; --peach: #F2B79A;
+      --shadow: 0 16px 60px rgba(17, 35, 30, 0.12); --radius: 24px; --max: 1180px;
+    }
+    body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: var(--paper); color: var(--ink); line-height: 1.55; }
+    a { text-decoration: none; color: inherit; }
+    .wrap { width: min(calc(100% - 40px), var(--max)); margin: 0 auto; }
 
-/* ---- buttons ---- */
-.btn{display:inline-flex;align-items:center;gap:9px;font-family:'IBM Plex Mono',monospace;font-weight:600;font-size:14px;padding:14px 26px;border:1.5px solid var(--blue);background:var(--blue);color:var(--white);cursor:pointer;transition:all .25s ease;letter-spacing:.01em;border-radius:var(--radius);text-decoration:none;}
-.btn:hover{background:var(--blue-deep);border-color:var(--blue-deep);transform:translateY(-2px);box-shadow:0 8px 20px rgba(31,78,118,.25);}
-.btn-outline{background:transparent;color:var(--blue);border-style:dashed;}
-.btn-outline:hover{background:rgba(31,78,118,.06);transform:translateY(-2px);box-shadow:0 8px 20px rgba(31,78,118,.1);}
-.btn-red{background:var(--red);border-color:var(--red);}
-.btn-red:hover{background:#9E2F1B;border-color:#9E2F1B;box-shadow:0 8px 20px rgba(194,59,34,.3);}
+    /* top bar */
+    .topbar { background: var(--ink); color: #e1ede8; font-size: 0.8rem; font-weight: 500; letter-spacing: 0.02em; }
+    .topbar .wrap { display: flex; justify-content: center; gap: 24px; padding: 8px 0; flex-wrap: wrap; }
+    .topbar i { color: var(--lime); margin-right: 5px; }
 
-/* ---- header ---- */
-header{position:sticky;top:0;z-index:1000;background:rgba(246,244,236,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1.5px dashed var(--line);box-shadow:0 1px 12px rgba(0,0,0,.03);}
-.header-row{display:flex;align-items:center;justify-content:space-between;padding:16px 0;}
-.brand{display:flex;align-items:center;gap:12px;text-decoration:none;}
-.brand-text{font-weight:700;font-size:17px;color:var(--blue-deep);border:1.5px solid var(--blue-deep);border-left:4px solid var(--red);padding:8px 18px;background:var(--paper-dim);line-height:1.3;border-radius:var(--radius);transition:box-shadow .2s;box-shadow:var(--shadow-sm);}
-.brand-text span{color:var(--blue-deep);font-family:'IBM Plex Mono',monospace;font-size:11.5px;display:block;font-weight:600;letter-spacing:.04em;margin-top:2px;opacity:.8;}
-nav ul{display:flex;gap:26px;list-style:none;}
-nav a{text-decoration:none;color:var(--blue-deep);font-weight:700;font-size:14px;border-bottom:1.5px solid transparent;padding-bottom:3px;transition:.2s;}
-nav a:hover{color:var(--blue);border-color:var(--red);}
-nav a.active{color:var(--red);border-color:var(--red);}
-.header-actions{display:flex;align-items:center;gap:18px;}
-.phone-link{display:flex;align-items:center;gap:7px;font-family:'IBM Plex Mono',monospace;font-size:13.5px;font-weight:600;color:var(--blue-deep);text-decoration:none;transition:.2s;}
-.phone-link:hover{color:var(--red);}
-.phone-link i{color:var(--red);}
-.nav-toggle{display:none;background:none;border:none;font-size:20px;color:var(--blue-deep);cursor:pointer;padding:6px;}
+    /* header (ίδιο με την αρχική) */
+    header { position: sticky; top: 0; z-index: 50; background: rgba(246, 247, 244, 0.92); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid var(--line); }
+    .nav { height: 74px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { font-size: 1.55rem; font-weight: 850; letter-spacing: -0.03em; display: flex; align-items: center; gap: 6px; }
+    .brand i { color: var(--green); font-size: 1.6rem; }
+    .brand span { color: var(--green); }
+    nav { display: flex; gap: 28px; font-weight: 600; font-size: 0.9rem; color: #2b403a; }
+    nav a { transition: color 0.2s; border-bottom: 2px solid transparent; padding-bottom: 2px; white-space: nowrap; }
+    nav a:hover, nav a.active { color: var(--green); border-bottom-color: var(--lime); }
+    nav a.nav-test { background: var(--green); color: #fff; border: 0; border-radius: 50px; padding: 9px 18px; margin: -9px 0; font-weight: 800; transition: background 0.2s, transform 0.2s; }
+    nav a.nav-test:hover { color: #fff; background: var(--green-2); transform: translateY(-2px); }
+    .nav-test i { margin-right: 4px; }
+    .nav-actions { display: flex; align-items: center; gap: 10px; }
+    .nav-cta, .nav-test-btn { background: var(--green); color: #fff; padding: 11px 22px; border-radius: 50px; font-weight: 800; font-size: 0.85rem; transition: 0.2s; white-space: nowrap; }
+    .nav-test-btn { display: none; padding: 11px 18px; }
+    .nav-cta:hover, .nav-test-btn:hover { background: var(--green-2); transform: translateY(-2px); }
+    .nav-cta:active, .nav-test-btn:active { background: var(--red); transform: none; }
+    @media (max-width: 1240px) { nav { gap: 18px; font-size: 0.86rem; } .nav-cta { padding: 10px 16px; } }
+    @media (max-width: 1160px) { nav { display: none; } .nav-test-btn { display: inline-flex; align-items: center; gap: 6px; } }
 
-/* ---- page hero ---- */
-.page-hero{padding:60px 0 44px;border-bottom:1.5px dashed var(--line);position:relative;overflow:hidden;}
-.page-hero::before{content:'';position:absolute;top:-40%;right:-10%;width:500px;height:500px;background:radial-gradient(circle,rgba(31,78,118,.04) 0%,transparent 70%);pointer-events:none;}
-.eyebrow{font-family:'IBM Plex Mono',monospace;font-size:12.5px;color:var(--red);font-weight:600;margin-bottom:14px;display:inline-block;letter-spacing:.06em;background:rgba(194,59,34,.08);padding:5px 14px;border-radius:20px;}
-.page-hero h1{font-size:40px;line-height:1.15;max-width:720px;margin-bottom:16px;}
-.page-hero .lede{font-size:17px;color:var(--ink-soft);max-width:580px;margin-bottom:36px;}
+    /* hero (φόντο «σχέδιο μηχανικού» όπως στην αρχική) */
+    .page-hero {
+      position: relative; overflow: hidden; color: #fff; padding: 72px 0 64px;
+      background-color: #153A5A;
+      background-image:
+        radial-gradient(ellipse at 70% 40%, rgba(31,78,118,0.85) 0%, rgba(21,58,90,0) 60%),
+        linear-gradient(rgba(255,255,255,0.10) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.10) 1px, transparent 1px),
+        linear-gradient(rgba(255,255,255,0.045) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.045) 1px, transparent 1px);
+      background-size: 100% 100%, 190px 190px, 190px 190px, 38px 38px, 38px 38px;
+      background-position: center, -1px -1px, -1px -1px, -1px -1px, -1px -1px;
+    }
+    .back-home { display: flex; width: fit-content; align-items: center; gap: 8px; color: #C9D6E1; font-weight: 600; font-size: 0.9rem; margin-bottom: 26px; }
+    .back-home:hover { color: #fff; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 8px; font-size: 0.75rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: var(--peach); margin-bottom: 18px; }
+    .eyebrow::before { content: ""; width: 8px; height: 8px; background: var(--lime); border-radius: 50%; }
+    .page-hero h1 { font-size: clamp(2rem, 4.6vw, 3rem); line-height: 1.08; letter-spacing: -0.04em; max-width: 780px; }
+    .page-hero .lede { font-size: 1.12rem; font-weight: 600; color: #F1F5F8; max-width: 620px; margin-top: 18px; }
+    .callout { display: flex; gap: 16px; align-items: flex-start; max-width: 820px; margin-top: 32px; background: #fff; color: var(--ink); border-radius: 20px; padding: 22px 26px; box-shadow: 0 20px 50px rgba(0,0,0,0.3); border-left: 6px solid var(--red); }
+    .callout i { color: var(--red); font-size: 1.3rem; margin-top: 2px; flex-shrink: 0; }
+    .callout p { font-size: 0.98rem; font-weight: 600; color: var(--muted); }
+    .callout strong { color: var(--red); }
+    .jump { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 30px; }
+    .jump a { display: inline-flex; align-items: center; gap: 8px; padding: 9px 16px; border-radius: 50px; border: 1px solid rgba(255,255,255,0.35); color: #fff; font-weight: 700; font-size: 0.86rem; transition: 0.2s; }
+    .jump a:hover { background: rgba(255,255,255,0.12); border-color: #fff; }
+    .jump i { color: var(--lime); }
 
-/* ---- callout — ίδια χρώματα με το κουμπί «Αίτημα προσφοράς» ---- */
-.callout{
-  display:flex;
-  gap:14px;
-  align-items:flex-start;
-  background:var(--blue);
-  border:1.5px solid var(--blue-deep);
-  border-left:6px solid var(--red);
-  padding:22px 26px;
-  margin-top:32px;
-  border-radius:var(--radius-lg);
-  box-shadow:0 8px 24px rgba(31,78,118,.22);
-  transition:background .25s, box-shadow .25s, transform .25s;
-}
-.callout:hover{
-  background:var(--blue-deep);
-  box-shadow:0 12px 32px rgba(21,58,90,.32);
-  transform:translateY(-2px);
-}
-.callout i{color:#F2B79A;font-size:20px;margin-top:2px;flex-shrink:0;}
-.callout p{font-size:15px;font-weight:700;color:var(--white);line-height:1.55;}
-.callout strong{color:#F2B79A;}
+    /* scenarios */
+    .scenario { padding: 80px 0; border-bottom: 1px solid var(--line); scroll-margin-top: 84px; }
+    .scenario:nth-of-type(even) { background: #fff; }
+    .scenario-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; margin-bottom: 18px; flex-wrap: wrap; }
+    .kicker { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.12em; font-weight: 800; color: var(--green); margin-bottom: 10px; }
+    .scenario-head h2 { font-size: clamp(1.7rem, 3.4vw, 2.4rem); line-height: 1.05; letter-spacing: -0.04em; display: flex; align-items: center; gap: 14px; }
+    .scenario-head h2 i { width: 52px; height: 52px; border-radius: 16px; background: #edf4ef; color: var(--green); display: inline-grid; place-items: center; font-size: 1.3rem; flex-shrink: 0; }
+    .subtitle { font-weight: 700; color: var(--red); font-size: 1.05rem; }
+    .scenario-story { max-width: 720px; font-size: 1.05rem; font-weight: 500; color: var(--muted); margin-bottom: 32px; }
+    .compare { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+    .cost-col { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 28px 30px; display: flex; flex-direction: column; }
+    .scenario:nth-of-type(even) .cost-col { background: var(--paper); }
+    .cost-col.without { border-top: 4px solid var(--red); }
+    .cost-col.with { border-top: 4px solid var(--green); }
+    .cost-col h4 { font-size: 0.75rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 14px; display: flex; align-items: center; gap: 10px; }
+    .cost-col.without h4 { color: var(--red); }
+    .cost-col.with h4 { color: var(--green); }
+    .cost-col h4 i { width: 24px; height: 24px; border-radius: 50%; display: inline-grid; place-items: center; font-size: 0.65rem; }
+    .cost-col.without h4 i { background: rgba(194,59,34,0.12); }
+    .cost-col.with h4 i { background: var(--lime); color: var(--ink); }
+    .cost-list, .check-list { list-style: none; }
+    .cost-list li { display: flex; justify-content: space-between; gap: 16px; padding: 11px 0; border-bottom: 1px dashed var(--line); font-size: 0.95rem; font-weight: 500; }
+    .cost-list li span:last-child { font-weight: 800; white-space: nowrap; }
+    .cost-total { display: flex; justify-content: space-between; gap: 16px; margin-top: auto; padding-top: 16px; font-weight: 800; font-size: 1.05rem; }
+    .cost-total span:last-child { color: var(--red); font-size: 1.2rem; letter-spacing: -0.02em; white-space: nowrap; }
+    .check-list { margin-bottom: 20px; }
+    .check-list li { display: flex; gap: 10px; align-items: flex-start; padding: 11px 0; border-bottom: 1px dashed var(--line); font-size: 0.95rem; font-weight: 600; }
+    .check-list li i { color: var(--green); font-size: 0.85rem; margin-top: 4px; flex-shrink: 0; }
+    .pay-zero { margin-top: auto; background: var(--ink); color: #fff; padding: 15px 20px; border-radius: 16px; font-weight: 800; display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+    .pay-zero strong { color: var(--lime); }
+    .pay-zero span { font-weight: 500; font-size: 0.82rem; color: #b3c7c0; }
+    .scenario-note { display: flex; gap: 12px; align-items: flex-start; margin-top: 22px; max-width: 820px; background: #edf4ef; padding: 15px 20px; border-radius: 16px; }
+    .scenario-note i { color: var(--green); margin-top: 3px; flex-shrink: 0; }
+    .scenario-note p { font-weight: 600; font-size: 0.95rem; color: var(--green-2); }
 
-/* ---- scenario blocks ---- */
-.scenario{padding:64px 0;border-bottom:1.5px dashed var(--line);position:relative;transition:background .3s;}
+    /* summary (σκούρο, όπως οι «Καλύψεις») */
+    .summary { background: var(--ink); color: #fff; padding: 90px 0; }
+    .summary .kicker { color: var(--lime); }
+    .summary h2 { font-size: clamp(2rem, 4vw, 3rem); line-height: 1.04; letter-spacing: -0.05em; margin-bottom: 36px; }
+    .summary-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 26px; }
+    .summary-cell { padding: 30px 32px; border: 1px solid rgba(255,255,255,0.10); border-radius: 20px; background: rgba(255,255,255,0.04); }
+    .summary-cell .big { font-size: clamp(1.6rem, 3vw, 2.3rem); font-weight: 900; letter-spacing: -0.04em; line-height: 1.1; }
+    .summary-cell .big.accent { color: var(--lime); }
+    .summary-cell .caption { color: #d6e2dd; font-weight: 500; margin-top: 8px; }
+    .summary-line { font-size: 1.08rem; font-weight: 600; color: #e3ece8; max-width: 760px; }
+    .summary-line strong { color: var(--lime); }
 
-.scenario-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:22px;flex-wrap:wrap;}
-.scenario-tag{font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--red);font-weight:600;margin-bottom:8px;display:inline-block;letter-spacing:.06em;background:rgba(194,59,34,.08);padding:3px 12px;border-radius:20px;}
-.scenario-head h2{font-size:28px;display:flex;align-items:center;gap:12px;}
-.scenario-head h2 i{color:var(--blue);font-size:22px;background:rgba(31,78,118,.08);width:48px;height:48px;display:inline-flex;align-items:center;justify-content:center;border-radius:12px;flex-shrink:0;}
-.scenario-head .subtitle{font-style:italic;font-weight:700;color:var(--red);font-size:20px;text-align:right;}
-.scenario-story{max-width:720px;font-size:16px;color:var(--ink);margin-bottom:34px;line-height:1.7;}
+    /* cta (όπως το banner του τεστ) */
+    .cta { padding: 70px 0; background: #eaf1ec; }
+    .cta-box { display: grid; grid-template-columns: 1fr auto; gap: 30px; align-items: center; background: #fff; border-radius: var(--radius); padding: 36px 40px; box-shadow: var(--shadow); border: 2px solid var(--red); }
+    .cta-box h2 { font-size: clamp(1.6rem, 3vw, 2.1rem); letter-spacing: -0.03em; margin-bottom: 8px; line-height: 1.1; }
+    .cta-box p { color: var(--muted); font-weight: 600; }
+    .cta-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 14px 26px; border-radius: 60px; font-weight: 800; font-size: 0.95rem; border: 1px solid transparent; transition: 0.2s; white-space: nowrap; }
+    .btn-primary { background: var(--green); color: #fff; }
+    .btn-primary:hover { background: var(--green-2); transform: translateY(-3px); box-shadow: 0 8px 22px rgba(13,107,91,0.25); }
+    .btn-light { background: #fff; border-color: var(--line); }
+    .btn-light:hover { background: var(--paper); border-color: var(--muted); }
+    .cta-hint { margin-top: 14px; font-size: 0.9rem; font-weight: 600; color: var(--muted); }
+    .cta-hint a { color: var(--green); text-decoration: underline; }
 
-.compare{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1.5px solid var(--line);background:var(--white);border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow-md);}
-.cost-col{padding:28px 32px;}
-.cost-col.without{border-right:1.5px solid var(--line);background:rgba(194,59,34,.02);}
-.cost-col h4{font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:.04em;color:var(--blue-deep);margin-bottom:18px;display:flex;align-items:center;gap:8px;}
-.cost-col.without h4{color:var(--red);}
-.cost-col.without h4::before{content:'✕';font-size:12px;opacity:.7;}
-.cost-col.with h4{color:#1E7A3C;}
-.cost-col.with h4::before{content:'✓';font-size:12px;}
-.cost-list{list-style:none;}
-.cost-list li{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px dashed var(--line-soft);font-size:14.5px;}
-.cost-list li span:last-child{font-family:'IBM Plex Mono',monospace;font-weight:600;color:var(--ink);white-space:nowrap;}
-.cost-total{display:flex;justify-content:space-between;padding:16px 0 0;margin-top:8px;font-weight:700;color:var(--blue-deep);border-top:1.5px solid var(--line);}
-.cost-total span:last-child{font-family:'IBM Plex Mono',monospace;font-size:17px;}
-.check-list{list-style:none;margin-bottom:22px;}
-.check-list li{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px dashed var(--line-soft);font-size:14.5px;}
-.check-list li i{color:#1E7A3C;font-size:13px;margin-top:4px;flex-shrink:0;}
-.pay-zero{background:var(--blue-deep);color:var(--white);padding:16px 20px;font-weight:700;font-size:15px;display:flex;justify-content:space-between;align-items:center;gap:10px;border-radius:var(--radius);box-shadow:0 4px 14px rgba(21,58,90,.25);}
-.pay-zero span{font-family:'IBM Plex Mono',monospace;font-weight:400;font-size:12.5px;color:#B9C9D6;}
+    /* footer (ίδιο με την αρχική) */
+    footer { background: var(--ink); color: #fff; padding: 60px 0 24px; }
+    .footer-grid { display: grid; grid-template-columns: 1.6fr 1fr 1fr; gap: 50px; padding-bottom: 44px; border-bottom: 1px solid rgba(255,255,255,0.08); }
+    footer p, footer a { color: #b3c7c0; font-size: 0.9rem; }
+    footer a:hover { color: var(--lime); }
+    footer h4 { font-size: 0.9rem; font-weight: 700; margin-bottom: 14px; color: #fff; }
+    .footer-brand { font-size: 1.7rem; font-weight: 900; letter-spacing: -0.04em; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }
+    .footer-brand i, .footer-brand span { color: var(--lime); }
+    .footer-contact i { width: 18px; color: var(--lime); }
+    .copyright { padding-top: 20px; color: #70857e; font-size: 0.8rem; }
 
-.scenario-note{display:flex;gap:12px;align-items:flex-start;margin-top:26px;max-width:780px;background:rgba(255,255,255,.55);padding:16px 20px;border-radius:var(--radius);border-left:3px solid var(--red);}
-.scenario-note i{color:var(--red);font-size:15px;margin-top:2px;flex-shrink:0;}
-.scenario-note p{font-style:italic;font-weight:700;font-size:14.5px;color:var(--red);line-height:1.55;}
-
-/* ---- summary ---- */
-.summary{background:var(--blue-deep);color:var(--white);padding:76px 0;position:relative;overflow:hidden;}
-.summary::before{content:'';position:absolute;top:-30%;left:-5%;width:400px;height:400px;background:radial-gradient(circle,rgba(255,255,255,.04) 0%,transparent 70%);pointer-events:none;}
-.summary::after{content:'';position:absolute;bottom:-40%;right:-5%;width:500px;height:500px;background:radial-gradient(circle,rgba(242,183,154,.06) 0%,transparent 70%);pointer-events:none;}
-.summary h2{color:var(--white);font-size:30px;margin-bottom:40px;position:relative;z-index:1;}
-.summary-grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.16);margin-bottom:32px;border-radius:var(--radius-lg);overflow:hidden;position:relative;z-index:1;box-shadow:0 12px 40px rgba(0,0,0,.15);}
-.summary-cell{background:var(--blue-deep);padding:36px 38px;transition:background .25s;}
-.summary-cell:hover{background:rgba(31,78,118,.6);}
-.summary-cell .big{font-family:'IBM Plex Mono',monospace;font-size:28px;font-weight:700;line-height:1.2;}
-.summary-cell .big.accent{color:#F2B79A;}
-.summary-cell .caption{color:#B9C9D6;font-size:14px;margin-top:10px;line-height:1.5;}
-.ratio-line{font-size:16px;color:#D9E1E7;position:relative;z-index:1;}
-.ratio-line strong{color:#F2B79A;font-family:'IBM Plex Mono',monospace;font-size:20px;}
-.ratio-note{font-style:italic;font-size:14px;color:#B9C9D6;margin-top:12px;position:relative;z-index:1;}
-
-/* ---- cta ---- */
-.cta{padding:76px 0;}
-.cta-box{background:var(--paper-dim);border:1.5px solid var(--line);padding:48px 44px;display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap;border-radius:var(--radius-lg);box-shadow:var(--shadow-md);position:relative;overflow:hidden;}
-.cta-box::before{content:'';position:absolute;top:0;left:0;width:6px;height:100%;background:var(--red);}
-.cta-box h2{font-size:26px;margin-bottom:10px;}
-.cta-box p{color:var(--ink-soft);font-size:15px;}
-.cta-actions{display:flex;gap:14px;flex-wrap:wrap;}
-
-/* ---- footer (shared) ---- */
-footer{background:var(--paper);border-top:1.5px dashed var(--line);padding:60px 0 26px;}
-.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:40px;padding-bottom:40px;}
-.footer-grid h4{font-family:'IBM Plex Mono',monospace;font-size:12.5px;color:var(--blue);margin-bottom:18px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;}
-.footer-grid ul{list-style:none;}
-.footer-grid li{margin-bottom:10px;font-size:14px;color:var(--ink-soft);}
-.footer-grid a{text-decoration:none;color:var(--ink-soft);transition:.2s;}
-.footer-grid a:hover{color:var(--red);}
-.footer-brand p{font-size:14px;color:var(--ink-soft);margin-top:14px;max-width:280px;line-height:1.6;}
-.footer-bottom{border-top:1px solid var(--line-soft);padding-top:22px;font-family:'IBM Plex Mono',monospace;font-size:11.5px;color:var(--ink-soft);text-align:center;letter-spacing:.02em;}
-
-/* ---- animations ---- */
-@keyframes fadeUp{from{opacity:0;transform:translateY(16px);}to{opacity:1;transform:translateY(0);}}
-.scenario-head, .scenario-story, .compare, .scenario-note{animation:fadeUp .5s ease both;}
-.scenario-story{animation-delay:.05s;}
-.compare{animation-delay:.1s;}
-.scenario-note{animation-delay:.15s;}
-
-@media(max-width:960px){
-  .page-hero h1{font-size:32px;}
-  .compare{grid-template-columns:1fr;}
-  .cost-col.without{border-right:none;border-bottom:1.5px solid var(--line);}
-  .summary-grid{grid-template-columns:1fr;}
-  .footer-grid{grid-template-columns:1fr 1fr;}
-  .scenario-head h2{font-size:24px;}
-}
-@media(max-width:720px){
-  nav{display:none;}
-  .nav-toggle{display:block;}
-  .phone-link span{display:none;}
-  .page-hero h1{font-size:28px;}
-  .page-hero{padding:44px 0 36px;}
-  .scenario{padding:48px 0;}
-  .scenario-head{display:block;}
-  .scenario-head .subtitle{text-align:left;margin-top:8px;}
-  .scenario-head h2{font-size:22px;}
-  .scenario-head h2 i{width:40px;height:40px;font-size:18px;}
-  .cost-col{padding:22px 20px;}
-  .cta-box{display:block;padding:36px 28px;}
-  .cta-actions{margin-top:24px;}
-  .footer-grid{grid-template-columns:1fr;gap:30px;}
-  .summary-cell{padding:28px 24px;}
-  .summary-cell .big{font-size:22px;}
-  .summary h2{font-size:24px;}
-}
-</style>
+    @media (max-width: 900px) {
+      .compare, .summary-grid { grid-template-columns: 1fr; }
+      .cta-box { grid-template-columns: 1fr; padding: 28px 22px; }
+      .footer-grid { grid-template-columns: 1fr; gap: 30px; }
+      .scenario-head { flex-direction: column; align-items: flex-start; gap: 8px; }
+    }
+    @media (max-width: 550px) {
+      .wrap { width: min(calc(100% - 24px), var(--max)); }
+      .topbar .wrap { gap: 10px; font-size: 0.7rem; }
+      .nav { height: 64px; gap: 8px; }
+      .brand { font-size: 1.05rem; }
+      .brand i { font-size: 1.2rem; }
+      .nav-actions { gap: 6px; }
+      .nav-cta, .nav-test-btn { padding: 8px 12px; font-size: 0.72rem; }
+      .page-hero { padding: 40px 0 48px; }
+      .callout { padding: 18px; }
+      .scenario { padding: 56px 0; }
+      .scenario-head h2 i { width: 42px; height: 42px; font-size: 1.05rem; }
+      .cost-col { padding: 22px 18px; }
+      .cost-list li { font-size: 0.9rem; }
+      .summary { padding: 60px 0; }
+      .summary-cell { padding: 22px; }
+      .cta-actions .btn { width: 100%; }
+    }
+    @media (max-width: 400px) {
+      .brand i, .nav-cta i, .nav-test-btn i { display: none; }
+      .brand { font-size: 0.95rem; }
+      .nav-cta, .nav-test-btn { padding: 7px 10px; }
+    }
+    @media (max-width: 345px) { .cta-free { display: none; } }
+  </style>
 </head>
 <body>
 
-<header>
-  <div class="container header-row">
-    <a href="index.html" class="brand">
-      <div class="brand-text">ΑΣΦΑΛΕΙΕΣ ΑΘΗΤΑΚΗΣ<span>Ελύρου 7 Χανιά</span></div>
-    </a>
-    <nav>
-      <ul>
-        <li><a href="index.html#why">Γιατί εμάς</a></li>
-        <li><a href="index.html#coverage">Καλύψεις</a></li>
-        <li><a href="index.html#airbnb">Airbnb</a></li>
-        <li><a href="index.html#tenant">Ενοικιαστή</a></li>
-        <li><a href="index.html#faq">Ερωτήσεις</a></li>
-        <li><a href="index.html#contact">Επικοινωνία</a></li>
-      </ul>
-    </nav>
-    <div class="header-actions">
-      <a href="tel:28210 91830" class="phone-link"><i class="fas fa-phone"></i><span>28210 91830</span></a>
-      <a href="index.html#contact" class="btn">Αίτημα προσφοράς</a>
-    </div>
-    <button class="nav-toggle" aria-label="Μενού"><i class="fas fa-bars"></i></button>
-  </div>
-</header>
-
-<!-- PAGE HERO -->
-<section class="page-hero">
-  <div class="container">
-    <span class="eyebrow">ΑΣΦΑΛΕΙΑ ΚΑΤΟΙΚΙΑΣ ΕΝΟΙΚΙΑΣΤΗ</span>
-    <h1>5 πραγματικά σενάρια ζημιάς<br>Τι κοστίζει να μην είσαι καλυμμένος</h1>
-    <div class="callout">
-      <i class="fas fa-triangle-exclamation"></i>
-      <p><strong>Σημαντικό:</strong> σε κάθε σενάριο η ασφάλεια του ιδιοκτήτη δεν καλύπτει τίποτα από τα παρακάτω. Καλύπτει μόνο το κτίριο — όχι τα αντικείμενά σου ούτε την ευθύνη σου απέναντι σε τρίτους.</p>
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <div class="wrap">
+      <span><i class="fas fa-check-circle"></i> Δωρεάν προσφορά</span>
+      <span><i class="fas fa-phone-alt"></i> 2821 091 830</span>
+      <span><i class="fas fa-map-marker-alt"></i> Οδός Ελύρου 7, Χανιά</span>
+      <span><i class="fas fa-clock"></i> Απάντηση εντός 24 ωρών</span>
     </div>
   </div>
-</section>
 
-<!-- SCENARIO 1 -->
-<section class="scenario scenario-1">
-  <div class="container">
-    <div class="scenario-head">
-      <div>
-        <span class="scenario-tag">ΣΕΝΑΡΙΟ 1</span>
-        <h2><i class="fas fa-door-open"></i>Διάρρηξη</h2>
-      </div>
-      <div class="subtitle">Κλοπή laptop, κοσμήματα, μετρητά</div>
-    </div>
-    <p class="scenario-story">Έφυγες το Σαββατοκύριακο. Γύρισες Κυριακή βράδυ σε σπασμένη πόρτα. Laptop εργασίας, tablet, κοσμήματα και μετρητά — όλα gone.</p>
-    <div class="compare">
-      <div class="cost-col without">
-        <h4>ΚΟΣΤΟΣ ΧΩΡΙΣ ΑΣΦΑΛΕΙΑ</h4>
-        <ul class="cost-list">
-          <li><span>Laptop / tablet</span><span>900–1.800€</span></li>
-          <li><span>Κοσμήματα</span><span>400–2.000€</span></li>
-          <li><span>Μετρητά (μέχρι όσα βρέθηκαν)</span><span>έως 500€</span></li>
-          <li><span>Επισκευή / αλλαγή κλειδαριάς</span><span>100–400€</span></li>
-        </ul>
-        <div class="cost-total"><span>Σύνολο</span><span>1.700–4.800€</span></div>
-      </div>
-      <div class="cost-col with">
-        <h4>ΜΕ ΑΣΦΑΛΕΙΑ ΕΝΟΙΚΙΑΣΤΗ</h4>
-        <ul class="check-list">
-          <li><i class="fas fa-check"></i>Κλοπή με διάρρηξη — πλήρης αποζημίωση</li>
-          <li><i class="fas fa-check"></i>Αντικατάσταση κλειδαριάς</li>
-          <li><i class="fas fa-check"></i>Αποζημίωση σε 5–7 εργάσιμες</li>
-          <li><i class="fas fa-check"></i>Χωρίς απόδειξη αγοράς για χαμηλά ποσά</li>
-        </ul>
-        <div class="pay-zero">Εσύ πληρώνεις: 0€ <span>ή μόνο απαλλαγή</span></div>
+  <!-- HEADER -->
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="index.html">
+        <i class="fas fa-home"></i> Ασφάλιση<span>Κατοικίας</span>
+      </a>
+      <nav>
+        <a href="index.html#coverage">Καλύψεις</a>
+        <a href="index.html#airbnb">Airbnb</a>
+        <a href="index.html#tenant" class="active">Ενοικιαστή</a>
+        <a href="index.html#steps">Βήματα</a>
+        <a href="index.html#faq">FAQ</a>
+        <a href="index.html#quote">Επικοινωνία</a>
+        <a href="index.html#test" class="nav-test"><i class="fas fa-clipboard-check"></i> Κάντε το τεστ</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="nav-test-btn" href="index.html#test" aria-label="Κάντε το τεστ"><i class="fas fa-clipboard-check"></i><span> Τεστ</span></a>
+        <a class="nav-cta" href="index.html#quote"><i class="fas fa-file-invoice"></i> <span class="cta-free">Δωρεάν </span>προσφορά</a>
       </div>
     </div>
-    <div class="scenario-note"><i class="fas fa-circle-info"></i><p>Η κλοπή με διάρρηξη είναι η #1 πιο συχνή ζημιά σε αστικά διαμερίσματα — και η πιο εύκολη να καλυφθεί.</p></div>
-  </div>
-</section>
+  </header>
 
-<!-- SCENARIO 2 -->
-<section class="scenario scenario-2">
-  <div class="container">
-    <div class="scenario-head">
-      <div>
-        <span class="scenario-tag">ΣΕΝΑΡΙΟ 2</span>
-        <h2><i class="fas fa-water"></i>Πλημμύρα</h2>
+  <main>
+    <!-- HERO -->
+    <section class="page-hero">
+      <div class="wrap">
+        <a href="index.html#tenant" class="back-home"><i class="fas fa-arrow-left"></i> Πίσω στην ασφάλεια ενοικιαστή</a>
+        <div class="eyebrow">Ασφάλεια ενοικιαστή</div>
+        <h1>5 πραγματικά σενάρια ζημιάς: τι κοστίζει να μην είστε καλυμμένοι</h1>
+        <p class="lede">Πέντε καθημερινές ζημιές σε σπίτι που νοικιάζετε: πόσο θα πληρώνατε από την τσέπη σας και τι αναλαμβάνει η ασφάλεια ενοικιαστή.</p>
+        <div class="callout">
+          <i class="fas fa-triangle-exclamation"></i>
+          <p><strong>Σημαντικό:</strong> η ασφάλεια του ιδιοκτήτη συνήθως καλύπτει μόνο το κτίριο. Δεν καλύπτει τα δικά σας αντικείμενα ούτε την ευθύνη σας απέναντι σε τρίτους, που είναι όσα βλέπετε στα παρακάτω σενάρια.</p>
+        </div>
+        <div class="jump">
+          <a href="#senario-1"><i class="fas fa-door-open"></i> Διάρρηξη</a>
+          <a href="#senario-2"><i class="fas fa-water"></i> Πλημμύρα</a>
+          <a href="#senario-3"><i class="fas fa-fire"></i> Φωτιά</a>
+          <a href="#senario-4"><i class="fas fa-user-injured"></i> Τραυματισμός</a>
+          <a href="#senario-5"><i class="fas fa-window-maximize"></i> Θραύση τζαμιού</a>
+        </div>
       </div>
-      <div class="subtitle">Ζημιά στον γείτονα από κάτω</div>
-    </div>
-    <p class="scenario-story">Ξέχασες μια βρύση ανοιχτή. Το νερό κατέβηκε στο διαμέρισμα κάτω. Χάλασαν το ταβάνι, τα έπιπλα και η ηλεκτρολογική εγκατάσταση.</p>
-    <div class="compare">
-      <div class="cost-col without">
-        <h4>ΚΟΣΤΟΣ ΧΩΡΙΣ ΑΣΦΑΛΕΙΑ</h4>
-        <ul class="cost-list">
-          <li><span>Αποκατάσταση ταβανιού</span><span>800–2.500€</span></li>
-          <li><span>Έπιπλα / ρούχα γείτονα</span><span>500–2.000€</span></li>
-          <li><span>Ηλεκτρολογικές ζημιές</span><span>400–1.500€</span></li>
-          <li><span>Νομικά (αν μηνυθείς)</span><span>500–1.500€</span></li>
-        </ul>
-        <div class="cost-total"><span>Σύνολο</span><span>2.200–7.500€</span></div>
-      </div>
-      <div class="cost-col with">
-        <h4>ΜΕ ΑΣΦΑΛΕΙΑ ΕΝΟΙΚΙΑΣΤΗ</h4>
-        <ul class="check-list">
-          <li><i class="fas fa-check"></i>Αστική ευθύνη προς τρίτους — πλήρης</li>
-          <li><i class="fas fa-check"></i>Νομική προστασία συμπεριλαμβάνεται</li>
-          <li><i class="fas fa-check"></i>Επικοινωνία με τον γείτονα μέσω του ασφαλιστή</li>
-          <li><i class="fas fa-check"></i>Κάλυψη έως 150.000€</li>
-        </ul>
-        <div class="pay-zero">Εσύ πληρώνεις: 0€ <span>ή μόνο απαλλαγή</span></div>
-      </div>
-    </div>
-    <div class="scenario-note"><i class="fas fa-circle-info"></i><p>Ο πιο συχνός λόγος διαμάχης μεταξύ ενοικιαστή και γείτονα — και ο πιο υποτιμημένος κίνδυνος.</p></div>
-  </div>
-</section>
+    </section>
 
-<!-- SCENARIO 3 -->
-<section class="scenario scenario-3">
-  <div class="container">
-    <div class="scenario-head">
-      <div>
-        <span class="scenario-tag">ΣΕΝΑΡΙΟ 3</span>
-        <h2><i class="fas fa-fire"></i>Φωτιά στην κουζίνα</h2>
+    <!-- SCENARIO 1 -->
+    <section class="scenario" id="senario-1">
+      <div class="wrap">
+        <div class="scenario-head">
+          <div>
+            <div class="kicker">Σενάριο 1</div>
+            <h2><i class="fas fa-door-open"></i>Διάρρηξη</h2>
+          </div>
+          <div class="subtitle">Κλοπή laptop, κοσμημάτων, μετρητών</div>
+        </div>
+        <p class="scenario-story">Λείψατε το Σαββατοκύριακο. Γυρίσατε Κυριακή βράδυ και βρήκατε την πόρτα σπασμένη. Laptop εργασίας, tablet, κοσμήματα και μετρητά έχουν χαθεί.</p>
+        <div class="compare">
+          <div class="cost-col without">
+            <h4><i class="fas fa-xmark"></i> Κόστος χωρίς ασφάλεια</h4>
+            <ul class="cost-list">
+              <li><span>Laptop / tablet</span><span>900–1.800€</span></li>
+              <li><span>Κοσμήματα</span><span>400–2.000€</span></li>
+              <li><span>Μετρητά</span><span>έως 500€</span></li>
+              <li><span>Επισκευή / αλλαγή κλειδαριάς</span><span>100–400€</span></li>
+            </ul>
+            <div class="cost-total"><span>Σύνολο</span><span>1.700–4.800€</span></div>
+          </div>
+          <div class="cost-col with">
+            <h4><i class="fas fa-check"></i> Με ασφάλεια ενοικιαστή</h4>
+            <ul class="check-list">
+              <li><i class="fas fa-check"></i>Κλοπή με διάρρηξη: αποζημίωση για τα αντικείμενά σας</li>
+              <li><i class="fas fa-check"></i>Αντικατάσταση κλειδαριάς</li>
+              <li><i class="fas fa-check"></i>Αποζημίωση σε 5–7 εργάσιμες</li>
+              <li><i class="fas fa-check"></i>Χωρίς απόδειξη αγοράς για χαμηλά ποσά</li>
+            </ul>
+            <div class="pay-zero"><div>Εσείς πληρώνετε: <strong>0€</strong></div><span>ή μόνο την απαλλαγή</span></div>
+          </div>
+        </div>
+        <div class="scenario-note"><i class="fas fa-circle-info"></i><p>Η κλοπή με διάρρηξη είναι από τις πιο συχνές ζημιές σε διαμερίσματα, και από τις πιο εύκολες να καλυφθούν.</p></div>
       </div>
-      <div class="subtitle">Ζημιές ακινήτου & επίπλων</div>
-    </div>
-    <p class="scenario-story">Η εστία παρέμεινε αναμμένη. Η ζημιά επεκτάθηκε στα ντουλάπια και την οροφή. Ο ιδιοκτήτης ζητά αποζημίωση και το σπίτι είναι ακατοίκητο.</p>
-    <div class="compare">
-      <div class="cost-col without">
-        <h4>ΚΟΣΤΟΣ ΧΩΡΙΣ ΑΣΦΑΛΕΙΑ</h4>
-        <ul class="cost-list">
-          <li><span>Αποκατάσταση κουζίνας / ντουλαπιών</span><span>2.000–5.000€</span></li>
-          <li><span>Βαψίματα / οροφή</span><span>500–2.000€</span></li>
-          <li><span>Δικά σου έπιπλα & συσκευές</span><span>1.000–3.500€</span></li>
-          <li><span>Προσωρινή διαμονή (hotel κ.λπ.)</span><span>500–1.500€</span></li>
-          <li><span>Απαίτηση ιδιοκτήτη</span><span>500–1.000€</span></li>
-        </ul>
-        <div class="cost-total"><span>Σύνολο</span><span>4.500–13.000€</span></div>
-      </div>
-      <div class="cost-col with">
-        <h4>ΜΕ ΑΣΦΑΛΕΙΑ ΕΝΟΙΚΙΑΣΤΗ</h4>
-        <ul class="check-list">
-          <li><i class="fas fa-check"></i>Ζημιές από φωτιά & καπνό — πλήρης</li>
-          <li><i class="fas fa-check"></i>Δικά σου αντικείμενα — αποζημίωση</li>
-          <li><i class="fas fa-check"></i>Αστική ευθύνη προς τον ιδιοκτήτη</li>
-          <li><i class="fas fa-check"></i>Προσωρινή διαμονή (συχνά καλύπτεται)</li>
-        </ul>
-        <div class="pay-zero">Εσύ πληρώνεις: 0€ <span>ή μόνο απαλλαγή</span></div>
-      </div>
-    </div>
-    <div class="scenario-note"><i class="fas fa-circle-info"></i><p>Οι μικρές πυρκαγιές κουζίνας είναι η #1 αιτία ζημιών σε αστικά διαμερίσματα στην Ευρώπη — και η αμέλεια καλύπτεται πλήρως.</p></div>
-  </div>
-</section>
+    </section>
 
-<!-- SCENARIO 4 -->
-<section class="scenario scenario-4">
-  <div class="container">
-    <div class="scenario-head">
-      <div>
-        <span class="scenario-tag">ΣΕΝΑΡΙΟ 4</span>
-        <h2><i class="fas fa-user-injured"></i>Τραυματισμός επισκέπτη</h2>
+    <!-- SCENARIO 2 -->
+    <section class="scenario" id="senario-2">
+      <div class="wrap">
+        <div class="scenario-head">
+          <div>
+            <div class="kicker">Σενάριο 2</div>
+            <h2><i class="fas fa-water"></i>Πλημμύρα</h2>
+          </div>
+          <div class="subtitle">Ζημιά στον γείτονα από κάτω</div>
+        </div>
+        <p class="scenario-story">Ξεχάσατε μια βρύση ανοιχτή. Το νερό κατέβηκε στο διαμέρισμα από κάτω και χάλασε το ταβάνι, τα έπιπλα και την ηλεκτρολογική εγκατάσταση.</p>
+        <div class="compare">
+          <div class="cost-col without">
+            <h4><i class="fas fa-xmark"></i> Κόστος χωρίς ασφάλεια</h4>
+            <ul class="cost-list">
+              <li><span>Αποκατάσταση ταβανιού</span><span>800–2.500€</span></li>
+              <li><span>Έπιπλα / ρούχα γείτονα</span><span>500–2.000€</span></li>
+              <li><span>Ηλεκτρολογικές ζημιές</span><span>400–1.500€</span></li>
+              <li><span>Νομικά (αν σας μηνύσουν)</span><span>500–1.500€</span></li>
+            </ul>
+            <div class="cost-total"><span>Σύνολο</span><span>2.200–7.500€</span></div>
+          </div>
+          <div class="cost-col with">
+            <h4><i class="fas fa-check"></i> Με ασφάλεια ενοικιαστή</h4>
+            <ul class="check-list">
+              <li><i class="fas fa-check"></i>Αστική ευθύνη προς τρίτους</li>
+              <li><i class="fas fa-check"></i>Νομική προστασία</li>
+              <li><i class="fas fa-check"></i>Επικοινωνία με τον γείτονα μέσω του ασφαλιστή</li>
+              <li><i class="fas fa-check"></i>Κάλυψη έως 150.000€</li>
+            </ul>
+            <div class="pay-zero"><div>Εσείς πληρώνετε: <strong>0€</strong></div><span>ή μόνο την απαλλαγή</span></div>
+          </div>
+        </div>
+        <div class="scenario-note"><i class="fas fa-circle-info"></i><p>Από τους πιο συχνούς λόγους διαφωνίας ανάμεσα σε ενοικιαστή και γείτονα, και από τους πιο υποτιμημένους κινδύνους.</p></div>
       </div>
-      <div class="subtitle">Φίλος χτυπά στο σπίτι σου</div>
-    </div>
-    <p class="scenario-story">Φίλος σκοντάφτει σε ανασηκωμένο χαλί και σπάει τον καρπό του. Ζητά αποζημίωση για ιατρικά έξοδα και απώλεια εισοδήματος λόγω αδυναμίας εργασίας.</p>
-    <div class="compare">
-      <div class="cost-col without">
-        <h4>ΚΟΣΤΟΣ ΧΩΡΙΣ ΑΣΦΑΛΕΙΑ</h4>
-        <ul class="cost-list">
-          <li><span>Ιατρικά / χειρουργείο</span><span>500–2.000€</span></li>
-          <li><span>Απώλεια εισοδήματος τρίτου</span><span>500–1.500€</span></li>
-          <li><span>Νομικά αν μηνυθείς</span><span>500–1.500€</span></li>
-        </ul>
-        <div class="cost-total"><span>Σύνολο</span><span>1.500–5.000€</span></div>
-      </div>
-      <div class="cost-col with">
-        <h4>ΜΕ ΑΣΦΑΛΕΙΑ ΕΝΟΙΚΙΑΣΤΗ</h4>
-        <ul class="check-list">
-          <li><i class="fas fa-check"></i>Αστική ευθύνη εντός κατοικίας — πλήρης</li>
-          <li><i class="fas fa-check"></i>Ιατρικά & νοσοκομειακά έξοδα τρίτου</li>
-          <li><i class="fas fa-check"></i>Νομική υπεράσπιση αν μηνυθείς</li>
-          <li><i class="fas fa-check"></i>Εξωδικαστική διευθέτηση</li>
-        </ul>
-        <div class="pay-zero">Εσύ πληρώνεις: 0€ <span>ή μόνο απαλλαγή</span></div>
-      </div>
-    </div>
-    <div class="scenario-note"><i class="fas fa-circle-info"></i><p>Σπάνιο αλλά εξαιρετικά δαπανηρό. Αφορά συχνά γνωστούς και φίλους — όχι αγνώστους. Το πιο αναπάντεχο σενάριο.</p></div>
-  </div>
-</section>
+    </section>
 
-<!-- SCENARIO 5 -->
-<section class="scenario scenario-5">
-  <div class="container">
-    <div class="scenario-head">
-      <div>
-        <span class="scenario-tag">ΣΕΝΑΡΙΟ 5</span>
-        <h2><i class="fas fa-window-maximize"></i>Θραύση τζαμιού</h2>
+    <!-- SCENARIO 3 -->
+    <section class="scenario" id="senario-3">
+      <div class="wrap">
+        <div class="scenario-head">
+          <div>
+            <div class="kicker">Σενάριο 3</div>
+            <h2><i class="fas fa-fire"></i>Φωτιά στην κουζίνα</h2>
+          </div>
+          <div class="subtitle">Ζημιές ακινήτου & επίπλων</div>
+        </div>
+        <p class="scenario-story">Η εστία έμεινε αναμμένη. Η φωτιά επεκτάθηκε στα ντουλάπια και την οροφή. Ο ιδιοκτήτης ζητά αποζημίωση και το σπίτι δεν κατοικείται για κάποιες εβδομάδες.</p>
+        <div class="compare">
+          <div class="cost-col without">
+            <h4><i class="fas fa-xmark"></i> Κόστος χωρίς ασφάλεια</h4>
+            <ul class="cost-list">
+              <li><span>Αποκατάσταση κουζίνας / ντουλαπιών</span><span>2.000–5.000€</span></li>
+              <li><span>Βαψίματα / οροφή</span><span>500–2.000€</span></li>
+              <li><span>Δικά σας έπιπλα & συσκευές</span><span>1.000–3.500€</span></li>
+              <li><span>Προσωρινή διαμονή (ξενοδοχείο κ.λπ.)</span><span>500–1.500€</span></li>
+              <li><span>Απαίτηση ιδιοκτήτη</span><span>500–1.000€</span></li>
+            </ul>
+            <div class="cost-total"><span>Σύνολο</span><span>4.500–13.000€</span></div>
+          </div>
+          <div class="cost-col with">
+            <h4><i class="fas fa-check"></i> Με ασφάλεια ενοικιαστή</h4>
+            <ul class="check-list">
+              <li><i class="fas fa-check"></i>Ζημιές από φωτιά & καπνό</li>
+              <li><i class="fas fa-check"></i>Αποζημίωση για τα δικά σας αντικείμενα</li>
+              <li><i class="fas fa-check"></i>Αστική ευθύνη προς τον ιδιοκτήτη</li>
+              <li><i class="fas fa-check"></i>Προσωρινή διαμονή (ανάλογα με το πακέτο)</li>
+            </ul>
+            <div class="pay-zero"><div>Εσείς πληρώνετε: <strong>0€</strong></div><span>ή μόνο την απαλλαγή</span></div>
+          </div>
+        </div>
+        <div class="scenario-note"><i class="fas fa-circle-info"></i><p>Οι μικρές πυρκαγιές στην κουζίνα είναι από τις πιο συχνές αιτίες ζημιάς σε διαμερίσματα, και συνήθως καλύπτονται ακόμη κι όταν οφείλονται σε απροσεξία.</p></div>
       </div>
-      <div class="subtitle">Βανδαλισμός ή τυχαίο ατύχημα</div>
-    </div>
-    <p class="scenario-story">Σπάει ένα παράθυρο από μπάλα, βανδαλισμό ή εξωτερικό χτύπημα. Χρειάζεται αντικατάσταση κρυστάλλου και επισκευή του πλαισίου.</p>
-    <div class="compare">
-      <div class="cost-col without">
-        <h4>ΚΟΣΤΟΣ ΧΩΡΙΣ ΑΣΦΑΛΕΙΑ</h4>
-        <ul class="cost-list">
-          <li><span>Αντικατάσταση κρυστάλλου</span><span>150–500€</span></li>
-          <li><span>Αλουμίνιο / πλαίσιο</span><span>100–500€</span></li>
-          <li><span>Τεχνικός / τοποθέτηση</span><span>50–200€</span></li>
-        </ul>
-        <div class="cost-total"><span>Σύνολο</span><span>300–1.200€</span></div>
-      </div>
-      <div class="cost-col with">
-        <h4>ΜΕ ΑΣΦΑΛΕΙΑ ΕΝΟΙΚΙΑΣΤΗ</h4>
-        <ul class="check-list">
-          <li><i class="fas fa-check"></i>Θραύση κρυστάλλων — τυπική βασική κάλυψη</li>
-          <li><i class="fas fa-check"></i>Βανδαλισμός (σε πλήρη πλάνα)</li>
-          <li><i class="fas fa-check"></i>Έκτακτη επισκευή εντός 24 ωρών</li>
-          <li><i class="fas fa-check"></i>Υψηλότατο ποσοστό έγκρισης (&gt;95%)</li>
-        </ul>
-        <div class="pay-zero">Εσύ πληρώνεις: 0€ <span>ή μόνο απαλλαγή</span></div>
-      </div>
-    </div>
-    <div class="scenario-note"><i class="fas fa-circle-info"></i><p>Το πιο συνηθισμένο και αδικαιολόγητο κόστος. Καλύπτεται πάντα, ακόμα και από τα πιο βασικά πλάνα.</p></div>
-  </div>
-</section>
+    </section>
 
-<!-- SUMMARY -->
-<section class="summary">
-  <div class="container">
-    <h2>Το συμπέρασμα σε αριθμούς</h2>
-    <div class="summary-grid">
-      <div class="summary-cell">
-        <div class="big">1.700 – 13.000€</div>
-        <div class="caption">κόστος ανά μεμονωμένο συμβάν, χωρίς ασφάλεια</div>
+    <!-- SCENARIO 4 -->
+    <section class="scenario" id="senario-4">
+      <div class="wrap">
+        <div class="scenario-head">
+          <div>
+            <div class="kicker">Σενάριο 4</div>
+            <h2><i class="fas fa-user-injured"></i>Τραυματισμός επισκέπτη</h2>
+          </div>
+          <div class="subtitle">Φίλος χτυπά στο σπίτι σας</div>
+        </div>
+        <p class="scenario-story">Ένας φίλος σκοντάφτει σε ανασηκωμένο χαλί και σπάει τον καρπό του. Ζητά αποζημίωση για τα ιατρικά έξοδα και για το εισόδημα που έχασε όσο δεν μπορούσε να δουλέψει.</p>
+        <div class="compare">
+          <div class="cost-col without">
+            <h4><i class="fas fa-xmark"></i> Κόστος χωρίς ασφάλεια</h4>
+            <ul class="cost-list">
+              <li><span>Ιατρικά / χειρουργείο</span><span>500–2.000€</span></li>
+              <li><span>Απώλεια εισοδήματος τρίτου</span><span>500–1.500€</span></li>
+              <li><span>Νομικά (αν σας μηνύσουν)</span><span>500–1.500€</span></li>
+            </ul>
+            <div class="cost-total"><span>Σύνολο</span><span>1.500–5.000€</span></div>
+          </div>
+          <div class="cost-col with">
+            <h4><i class="fas fa-check"></i> Με ασφάλεια ενοικιαστή</h4>
+            <ul class="check-list">
+              <li><i class="fas fa-check"></i>Αστική ευθύνη εντός κατοικίας</li>
+              <li><i class="fas fa-check"></i>Ιατρικά & νοσοκομειακά έξοδα τρίτου</li>
+              <li><i class="fas fa-check"></i>Νομική υπεράσπιση αν σας μηνύσουν</li>
+              <li><i class="fas fa-check"></i>Εξωδικαστική διευθέτηση</li>
+            </ul>
+            <div class="pay-zero"><div>Εσείς πληρώνετε: <strong>0€</strong></div><span>ή μόνο την απαλλαγή</span></div>
+          </div>
+        </div>
+        <div class="scenario-note"><i class="fas fa-circle-info"></i><p>Σπάνιο, αλλά ακριβό. Συνήθως αφορά γνωστούς και φίλους, όχι αγνώστους, γι' αυτό είναι και το πιο αναπάντεχο σενάριο.</p></div>
       </div>
-      <div class="summary-cell">
-        <div class="big accent">8 – 15€ / μήνα</div>
-        <div class="caption">πλήρης κάλυψη κατοικίας & ευθύνης, με ασφάλεια ενοικιαστή</div>
-      </div>
-    </div>
-    <p class="ratio-line">Αναλογία κινδύνου προς κόστος ασφάλειας: <strong>38 προς 1</strong></p>
-    <p class="ratio-note">Κανένα άλλο ασφαλιστικό προϊόν δεν έχει τέτοια αναλογία προστασίας.</p>
-  </div>
-</section>
+    </section>
 
-<!-- CTA -->
-<section class="cta">
-  <div class="container">
-    <div class="cta-box">
-      <div>
-        <h2>Ζήτα δωρεάν προσφορά τώρα</h2>
-        <p>Χωρίς δέσμευση · Άμεση έκδοση · Κάλυψη από αύριο</p>
+    <!-- SCENARIO 5 -->
+    <section class="scenario" id="senario-5">
+      <div class="wrap">
+        <div class="scenario-head">
+          <div>
+            <div class="kicker">Σενάριο 5</div>
+            <h2><i class="fas fa-window-maximize"></i>Θραύση τζαμιού</h2>
+          </div>
+          <div class="subtitle">Βανδαλισμός ή τυχαίο ατύχημα</div>
+        </div>
+        <p class="scenario-story">Ένα παράθυρο σπάει από μπάλα, βανδαλισμό ή εξωτερικό χτύπημα. Χρειάζεται αντικατάσταση του κρυστάλλου και επισκευή του πλαισίου.</p>
+        <div class="compare">
+          <div class="cost-col without">
+            <h4><i class="fas fa-xmark"></i> Κόστος χωρίς ασφάλεια</h4>
+            <ul class="cost-list">
+              <li><span>Αντικατάσταση κρυστάλλου</span><span>150–500€</span></li>
+              <li><span>Αλουμίνιο / πλαίσιο</span><span>100–500€</span></li>
+              <li><span>Τεχνικός / τοποθέτηση</span><span>50–200€</span></li>
+            </ul>
+            <div class="cost-total"><span>Σύνολο</span><span>300–1.200€</span></div>
+          </div>
+          <div class="cost-col with">
+            <h4><i class="fas fa-check"></i> Με ασφάλεια ενοικιαστή</h4>
+            <ul class="check-list">
+              <li><i class="fas fa-check"></i>Θραύση κρυστάλλων</li>
+              <li><i class="fas fa-check"></i>Βανδαλισμός (στα πληρέστερα πακέτα)</li>
+              <li><i class="fas fa-check"></i>Γρήγορη αποκατάσταση</li>
+            </ul>
+            <div class="pay-zero"><div>Εσείς πληρώνετε: <strong>0€</strong></div><span>ή μόνο την απαλλαγή</span></div>
+          </div>
+        </div>
+        <div class="scenario-note"><i class="fas fa-circle-info"></i><p>Από τα πιο συνηθισμένα έξοδα που δεν χρειάζεται να πληρώσετε μόνοι σας. Η θραύση κρυστάλλων περιλαμβάνεται συνήθως ακόμη και στα βασικά πακέτα.</p></div>
       </div>
-      <div class="cta-actions">
-        <a href="tel:28210 91830" class="btn btn-outline"><i class="fas fa-phone"></i>28210 91830</a>
-        <a href="index.html#contact" class="btn btn-red">Ζητήστε προσφορά</a>
-      </div>
-    </div>
-  </div>
-</section>
+    </section>
 
-<footer>
-  <div class="container">
-    <div class="footer-grid">
-      <div class="footer-brand">
-        <div class="brand-text" style="color:var(--blue-deep);">Ασφάλιση Κατοικίας<span>ΧΑΝΙΑ · ΑΣΦΑΛΙΣΤΙΚΕΣ ΥΠΗΡΕΣΙΕΣ</span></div>
-        <p>Για ιδιοκτήτες που θέλουν ξεκάθαρη κάλυψη.</p>
+    <!-- SUMMARY -->
+    <section class="summary">
+      <div class="wrap">
+        <div class="kicker">Συμπέρασμα</div>
+        <h2>Το συμπέρασμα σε αριθμούς</h2>
+        <div class="summary-grid">
+          <div class="summary-cell">
+            <div class="big">300 – 13.000€</div>
+            <div class="caption">κόστος ανά συμβάν από τα παραπάνω σενάρια, χωρίς ασφάλεια</div>
+          </div>
+          <div class="summary-cell">
+            <div class="big accent">από 15€ / μήνα</div>
+            <div class="caption">ενδεικτική τιμή ασφάλισης· η τελική διαμορφώνεται ανάλογα με το ακίνητο και τις καλύψεις</div>
+          </div>
+        </div>
+        <p class="summary-line">Ένα μόνο σοβαρό συμβάν μπορεί να κοστίσει <strong>όσο πολλά χρόνια ασφάλιστρα</strong>.</p>
       </div>
-      <div><h4>ΣΕΛΙΔΑ</h4><ul>
-        <li><a href="index.html#why">Γιατί εμάς</a></li>
-        <li><a href="index.html#coverage">Καλύψεις</a></li>
-        <li><a href="index.html#airbnb">Airbnb</a></li>
-        <li><a href="index.html#tenant">Ενοικιαστή</a></li>
-        <li><a href="senaria-zimias.html">Σενάρια Ζημιάς</a></li>
-        <li><a href="index.html#faq">Ερωτήσεις</a></li>
-        <li><a href="index.html#contact">Επικοινωνία</a></li>
-      </ul></div>
-      <div><h4>ΥΠΗΡΕΣΙΕΣ</h4><ul>
-        <li><a href="index.html#coverage">Ασφάλιση κατοικίας</a></li>
-        <li><a href="index.html#airbnb">Ασφάλιση Airbnb</a></li>
-        <li><a href="index.html#coverage">Ασφάλιση περιουσίας</a></li>
-        <li><a href="index.html#tenant">Ασφάλιση ενοικιαστή</a></li>
-      </ul></div>
-      <div><h4>ΕΠΙΚΟΙΝΩΝΙΑ</h4><ul>
-        <li><i class="fas fa-phone"></i> 28210 91830</li>
-        <li><i class="fas fa-envelope"></i> gathit@otenet.gr</li>
-        <li><i class="fas fa-map-marker-alt"></i> Οδός Ελύρου 7, Χανιά</li>
-      </ul></div>
-    </div>
-    <div class="footer-bottom">© 2026 ΑΣΦΑΛΙΣΗ ΚΑΤΟΙΚΙΑΣ — ΧΑΝΙΑ. ΟΙ ΤΕΛΙΚΟΙ ΟΡΟΙ ΚΑΛΥΨΗΣ ΚΑΘΟΡΙΖΟΝΤΑΙ ΑΠΟ ΤΟ ΑΣΦΑΛΙΣΤΗΡΙΟ ΣΥΜΒΟΛΑΙΟ.</div>
-  </div>
-</footer>
+    </section>
 
-<script>
-document.querySelector('.nav-toggle').addEventListener('click', ()=>{
-  const nav=document.querySelector('nav');
-  nav.style.display = nav.style.display==='block' ? 'none' : 'block';
-});
-</script>
+    <!-- CTA -->
+    <section class="cta">
+      <div class="wrap">
+        <div class="cta-box">
+          <div>
+            <h2>Ζητήστε δωρεάν προσφορά για ασφάλεια ενοικιαστή</h2>
+            <p>Χωρίς δέσμευση · Απάντηση εντός 24 ωρών</p>
+            <p class="cta-hint">Δεν ξέρετε τι κάλυψη χρειάζεστε; <a href="index.html#test">Κάντε πρώτα το τεστ</a>.</p>
+          </div>
+          <div class="cta-actions">
+            <a href="tel:2821091830" class="btn btn-light"><i class="fas fa-phone-alt"></i> 2821 091 830</a>
+            <a href="index.html#quote" class="btn btn-primary"><i class="fas fa-paper-plane"></i> Ζητήστε προσφορά</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand"><i class="fas fa-home"></i> Ασφάλιση<span>Κατοικίας</span></div>
+          <p>Τοπική ασφαλιστική εξυπηρέτηση στα Χανιά, για ιδιοκτήτες που θέλουν ξεκάθαρη κάλυψη και ανθρώπινη επικοινωνία.</p>
+        </div>
+        <div>
+          <h4>Σελίδα</h4>
+          <p><a href="index.html#coverage">Καλύψεις</a></p>
+          <p><a href="index.html#airbnb">Airbnb</a></p>
+          <p><a href="index.html#tenant">Ασφάλεια ενοικιαστή</a></p>
+          <p><a href="senaria-zimias.html">Σενάρια ζημιάς ενοικιαστή</a></p>
+          <p><a href="index.html#steps">Βήματα</a></p>
+          <p><a href="index.html#faq">FAQ</a></p>
+          <p><a href="index.html#test">Τεστ ανασφάλιστης περιουσίας</a></p>
+        </div>
+        <div class="footer-contact">
+          <h4>Επικοινωνία</h4>
+          <p><i class="fas fa-phone"></i> <a href="tel:2821091830">2821 091 830</a></p>
+          <p><i class="fas fa-phone"></i> <a href="tel:2821091552">2821 091 552</a></p>
+          <p><i class="fas fa-envelope"></i> <a href="mailto:gathit@otenet.gr">gathit@otenet.gr</a></p>
+          <p><i class="fas fa-map-marker-alt"></i> Οδός Ελύρου 7, Χανιά</p>
+        </div>
+      </div>
+      <div class="copyright">© 2026 Ασφάλιση Κατοικίας — Χανιά. Τα ποσά είναι ενδεικτικά· οι τελικοί όροι κάλυψης καθορίζονται από το ασφαλιστήριο συμβόλαιο.</div>
+    </div>
+  </footer>
 </body>
 </html>
